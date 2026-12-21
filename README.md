@@ -1,5 +1,11 @@
  —  Formal Verification of 'the Collatz Conjecture' Problem via Phi-Zero Mathematics in Lean 4 — 
 
+
+!!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION FOUDATIONS::'Manual__Foundation' V0,V1 ETC DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
+
+.                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
+
+
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **collatz** (Article 1 of 9). Part of the
 phi-zero-formal test base: every theorem here is proved inside Lean 4 core
