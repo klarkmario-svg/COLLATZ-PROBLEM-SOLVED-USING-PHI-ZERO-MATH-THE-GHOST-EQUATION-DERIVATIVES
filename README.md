@@ -23,39 +23,57 @@ X = x + (x + 1/x) + x ... + x·Φ^1 + x·Φ^2 + · ·· + x·Φ^n
 The equation grows term by term: 1st term → x; 2nd terms (x, y) → x + (x + 1/x); 3rd terms (x, y, z) → x + (x + 1/x) + x; 4th or more terms → x + (x + 1/x) + x ... + x·Φ^1 (the ghost agent of balance, Φ, enters here); 5th or more → the full Ghost Equation with x·Φ^1 ... x·Φ^n. Every number opens infinitely in the fractal format (φ = φ + 1/φ + 1/φ …; "every number is a fractal"), so any target N admits N ≡ x + y ≡ x + (x + 1/x) ≡ x·Φ^1 ≡ x·Φ^2 ≡ … ≡ x·Φ^n ≡ N — the same term, diluted.
 
 THE GHOST EQUATION: ORIGINS
+
 Demonstration of the discovery of a "ghost" equation using a fast (polynomial-time) algorithm
 
 A "ghost" discovery is a linear search that emerges from an opportunity.
 If you have a discovery involving two or more terms, you need a system of equations to solve it. For example:
+
 x + y = a; x + y + z = c;
+
 x - y = b or x - y - z = c.
+
 It is known that, in a traditional system of equations, the greater the number of terms, the more complex the solution becomes:
 In the context of the P versus NP problem, the more cities (x, y, z, a, b, c...) there are, the more complex the calculation becomes. 
 
 The "Ghost Equation" solves systems of equations using only a single line.
+
 For instance, how can we solve the system x + y = 3—which presents only one proposition—as opposed to a system like this:
+
 Equation 1: x + y = 5
+
 Equation 2: xy = 1,
+
 given that the former system consists of only one discovery: x + y = 3?
 
 
 The "Ghost Equation" solves systems of equations using only a single line by reinserting the first term, 'x', effectively transforming the second term into 'x'. Observe:
+
 x + y = 3
+
 Let us transform 'y' into 'x' and reinsert it into the linear search:
 y = x + 1/x
 
 With 'y' transformed into the 'x' format, the discovery now consists exclusively of terms in the 'x' format. x + y = 3 → x (x + 1/x) = 3 → 2x² - 3x + 1 = 0,
+
 Solving this, we get—using the quadratic formula (Bhaskara's formula):
+
 x' = (3 + 1) / 4 = 4 / 4 = 1
+
 x'' = (3 - 1) / 4 = 2/4 = 1/2 (or 0.5)
 
 
 Linear equation in terms of the number of variables: (x, y, z, a, b, c...)=
 Equation expanding term by term:
+
 1st term → x
+
 2nd terms (x, y) → x + (x + 1/x)
+
 3rd terms (x, y, z) → x + (x + 1/x) + x
+
 4th or more terms (x, y, z, a) → x + (x + 1/x) + x ... + x · Φ^1 (HERE WE INSERT THE 'GHOST AGENT' OF EQUILIBRIUM, 'Φ')
+
 5th or more terms (x, y, z, a, b, c...) → x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n (HERE THE 'GHOST EQUATION' IS BORN)
 
 Why is this transformation and re-inclusion of 'y' into 'x'—in the form 'x + 1/x...'—possible? Is it possible because any number can undergo a form of numerical dilution, following a pattern similar to the fractal nature of the golden ratio, phi (φ)? 
