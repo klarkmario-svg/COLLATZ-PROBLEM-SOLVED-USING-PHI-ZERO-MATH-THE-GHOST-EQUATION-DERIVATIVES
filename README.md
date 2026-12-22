@@ -77,9 +77,13 @@ a number 'N'—where 'N' = 3—we have:
 Every number opens infinitely
 
 3 = x
+
 3 = x + (x + 1/x)
+
 3 = x + (x + 1/x) + x
+
 3 = x + (x + 1/x) + x ... + x · Φ^1
+
 3 = x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · · · + x · Φ^n
 
 
