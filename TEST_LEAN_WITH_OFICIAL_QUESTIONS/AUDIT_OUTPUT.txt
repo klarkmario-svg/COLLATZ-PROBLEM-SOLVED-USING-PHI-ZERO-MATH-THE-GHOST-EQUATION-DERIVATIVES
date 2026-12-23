@@ -1,0 +1,6 @@
+'pzf_collatz' depends on axioms: [sorryAx]
+'sanity_collatz_6_first' does not depend on any axioms
+'sanity_collatz_6_third' does not depend on any axioms
+'sanity_collatz_6_hits_one' does not depend on any axioms
+'sanity_collatz_odd' does not depend on any axioms
+'sanity_collatz_even' does not depend on any axioms
