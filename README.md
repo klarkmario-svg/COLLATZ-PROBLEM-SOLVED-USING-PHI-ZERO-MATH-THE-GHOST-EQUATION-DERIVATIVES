@@ -1,10 +1,10 @@
  —  Formal Verification of 'the Collatz Conjecture' Problem via Phi-Zero Mathematics in Lean 4 — 
 
- .
- 
-                                                                                    ATENTION
+Note: If you submit this material to an AI, request — to help prevent errors on the AI's part. If you submit this material to an AI, request an in-depth analysis.  SUBMIT ANY TEST  +Manual__Foundations_of_Phi_zero_Math_&_Ghost_Equation_EN-final version — AS ASK DEEP READING FROM AI ,rather than just a superficial read — to help prevent errors on the AI's part.
+> THE AUTHOR.
+                 ATENTION
 																					
-    ATENTION
+
 =THE TWO VERSIONS OF THE SAME TEST=
 1=SHORT VERSION= I’ve generated a new test suite using CLAY OFICIAL questions verbatim, So I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the TEST_LEAN_WITH_OFICIAL_QUESTIONS folder contain the direct, specific questions exactly as required by Clay and nothing more 2 =FULLTEST= in the 'MAIN' you will see previous test . it test the central thesis too ond the full theory at the same time .
 
